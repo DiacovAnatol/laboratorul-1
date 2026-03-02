@@ -1,0 +1,243 @@
+/* =========================
+   ОСНОВНЫЕ НАСТРОЙКИ
+========================= */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0f0f0f;
+    color: #e0e0e0;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Заголовки */
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 1px;
+}
+
+/* Текст */
+p {
+    font-weight: 300;
+    line-height: 1.6;
+    color: #aaa;
+}
+
+/* =========================
+   ШАПКА САЙТА
+========================= */
+
+header {
+    background-color: #111;
+    border-bottom: 2px solid #8b0000;
+    padding: 12px 40px;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 120px;
+    height: auto;
+    transition: opacity 0.2s ease;
+}
+
+.logo:hover {
+    opacity: 0.8;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 22px;
+    color: #fcfcfc;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #e0e0e0;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+nav a:hover {
+    color: #c40000;
+}
+
+/* =========================
+   ОСНОВНОЙ КОНТЕНТ
+========================= */
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* =========================
+   ГЕРОЙ (ЗАГОЛОВОК СТРАНИЦЫ)
+========================= */
+
+.timeline-hero {
+    position: relative;
+    height: 250px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    background-image: url('https://images.unsplash.com/photo-1461360370896-922624d12aa1?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(0,0,0,0.8) 0%, rgba(139,0,0,0.4) 100%);
+}
+
+.hero-title {
+    position: relative;
+    font-size: 56px;
+    margin: 0;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    z-index: 1;
+}
+
+.hero-subtitle {
+    position: relative;
+    font-size: 16px;
+    color: #ccc;
+    letter-spacing: 2px;
+    z-index: 1;
+}
+
+/* =========================
+   ТАЙМЛАЙН
+========================= */
+
+.timeline-section {
+    margin-bottom: 60px;
+    background-color: #111;
+    padding: 40px;
+    border-left: 4px solid #8b0000;
+}
+
+.timeline-container {
+    position: relative;
+}
+
+/* Вертикальная линия */
+.timeline-container::before {
+    content: '';
+    position: absolute;
+    left: 120px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: #8b0000;
+    opacity: 0.3;
+}
+
+.timeline-item {
+    display: flex;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-year {
+    width: 100px;
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #c40000;
+    padding-right: 30px;
+    text-align: right;
+    position: relative;
+}
+
+/* Точка на линии */
+.timeline-year::after {
+    content: '';
+    position: absolute;
+    right: -6px;
+    top: 8px;
+    width: 12px;
+    height: 12px;
+    background: #8b0000;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.timeline-content {
+    flex: 1;
+    padding-left: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #222;
+}
+
+.timeline-content h3 {
+    margin: 0 0 8px 0;
+    font-size: 20px;
+    color: #e0e0e0;
+}
+
+.timeline-content p {
+    margin: 0;
+    font-size: 14px;
+    color: #999;
+}
+
+/* Эффект при наведении */
+.timeline-item:hover .timeline-year {
+    color: #fff;
+}
+
+.timeline-item:hover .timeline-year::after {
+    background: #fff;
+    box-shadow: 0 0 10px #8b0000;
+}
+
+.timeline-item:hover .timeline-content h3 {
+    color: #c40000;
+}
+
+/* =========================
+   ПОДВАЛ
+========================= */
+
+footer {
+    background-color: #111;
+    color: #777;
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid #8b0000;
+    margin-top: 40px;
+}
+

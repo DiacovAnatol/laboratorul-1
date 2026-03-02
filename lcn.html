@@ -1,32 +1,129 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>La Cosa Nostra</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <title>La Cosa Nostra — Crime Andreas</title>
+    <link rel="stylesheet" href="lcn.css">
 </head>
-
 <body>
+    <header>
+        <div class="header-container">
+            <div class="brand">
+            <a href="index.html"><img src="../programare/index-images/photo_2025-05-16_06-38-52-Photoroom.png" alt="Crime Andreas Logo" class="logo"></a>
+                <h1>CRIME ANDREAS</h1>
+            </div>
 
-<h1>La Cosa Nostra</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="../programare/organizations.html">Organizations</a>
+                <a href="../programare/territories.html">Territories</a>
+                <a href="../programare/Gang.html">Gangs</a>
+                <a href="../programare/timline.html">Timeline</a>
+            </nav>
+        </div>
+    </header>
 
-<nav>
-<a href="../programare/index.html">Home</a>
-<a href="../programare/organizations.html">Organizations</a>
-<a href="../programare/territories.html">Territories</a>
-<a href="../programare/Gang.html">Gangs</a>
-<a href="../programare/timline.html">Timeline</a>
-</nav>
+    <main>
+        <!-- Hero section with image and title -->
+        <section class="org-hero">
+            <div class="hero-overlay"></div>
+            <h1 class="org-title">LA COSA NOSTRA</h1>
+            <p class="org-subtitle">"Our Thing" — The Shadow Over Los Santos</p>
+        </section>
 
-<hr>
+        <!-- Main description -->
+        <section class="org-description">
+            <div class="container">
+                <div class="description-text">
+                    <h2>Legacy of Honor and Crime</h2>
+                    <p>
+                        <strong>La Cosa Nostra</strong> is the oldest and most influential Italian-American criminal organization in Liberty City.
+                        Rooted in Sicilian traditions, the family built its empire on strict adherence to <em>omertà</em> (code of silence)
+                        and ruthless control over the underworld. Unlike street gangs, Cosa Nostra operates in the shadows, preferring to solve matters
+                        through connections in politics, police, and labor unions.
+                    </p>
+                </div>
+                <!-- Place for first image (next to text) -->
+                <div class="image-placeholder first-image">
+                    <img src="lcn-images/2ZUA6bE.png" alt="gun">
+                    <p class="caption">John Santomoni - underboss</p>
+                </div>
+            </div>
+        </section>
 
-<p>Italian criminal organization controlling casinos and rackets.</p>
+        <!-- Structure block + image -->
+        <section class="org-structure">
+            <div class="container reverse">
+                <div class="structure-content">
+                    <h3>Family Structure</h3>
+                    <p>The hierarchy of Cosa Nostra is as unshakable as church dogma. Everyone knows their place and duties.</p>
+                    <ul class="hierarchy-list">
+                        <li><span class="role">Boss (Don)</span> — Head of the family. Makes final decisions and controls the treasury.</li>
+                        <li><span class="role">Underboss</span> — The Don's right hand, supervises the most trusted capos.</li>
+                        <li><span class="role">Consigliere</span> — Advisor. Often a lawyer or accountant, resolves disputes and gives counsel.</li>
+                        <li><span class="role">Caporegime (Capo)</span> — Commander of a soldier "crew". Manages their own territory or business sector.</li>
+                        <li><span class="role">Soldiers (Soldati)</span> — "Made men". Authorized to use violence and participate in racketeering, heists, and murders.</li>
+                        <li><span class="role">Associates</span> — Not yet family members, but work for it: informants, corrupt officials, small-time criminals.</li>
+                    </ul>
+                </div>
+                <!-- Place for second image (hierarchy/old photo) -->
+                <div class="image-placeholder second-image">
+                    <img src="lcn-images/HW5F0D8.png" alt="boss"> 
+                    <p class="caption">Don Capasso</p>
+                </div>
+            </div>
+        </section>
 
-<h3>Structure</h3>
-<ul>
-<li>Boss</li>
-<li>Underboss</li>
-<li>Capos</li>
-<li>Soldiers</li>
-</ul>
+        <!-- Activities block + image -->
+        <section class="org-activities">
+            <div class="container">
+                <div class="activities-content">
+                    <h3>Spheres of Influence & Revenue</h3>
+                    <p>
+                        From legitimate business to bloody racketeering — Cosa Nostra's portfolio is diversified and vast.
+                        Families control the docks, construction, and even garbage collectors' unions.
+                    </p>
+                    <ul>
+                        <li><strong>Gambling Business:</strong> Underground casinos, poker rooms, and betting operations across Liberty City.</li>
+                        <li><strong> Racketeering & Protection:</strong> "Protection" of restaurants, bars, and warehouses in exchange for "membership fees".</li>
+                        <li><strong> Drug Trafficking:</strong> Though forbidden by old traditions, modern families actively trade heroin and cocaine.</li>
+                        <li><strong> Construction Industry:</strong> Kickbacks on contracts, material theft, and forcing expensive services through unions.</li>
+                        <li><strong> Money Laundering:</strong> Through a network of laundromats, car washes, and fast-food restaurants.</li>
+                        <li><strong> Corruption:</strong> Buying cops, judges, and politicians for protection from justice.</li>
+                    </ul>
+                </div>
+                <!-- Place for third image (casino/money) -->
+                <div class="image-placeholder third-image">
+                    <img src="lcn-images/12.png" alt="robbery">
+                    <p class="caption">Robbery in Bluebbery</p>
+                </div>
+            </div>
+        </section>
 
+        <!-- Additional block: Related gangs (for site navigation) -->
+        <section class="related-gangs">
+            <h3>Connected Organizations</h3>
+            <div class="gang-grid">
+                <div class="gang-card">
+                    <h4>Greco Crew</h4>
+                    <p>New influential crew in Los Santos.</p>
+                </div>
+                <div class="gang-card">
+                    <h4>Wojcik Brigade</h4>
+                    <p>Influx of Eastern Europeans Undesirables</p>
+                </div>
+                <div class="gang-card">
+                    <h4>Los Santos Vagos</h4>
+                    <p>Local gang with strong presence in Los Santos.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright © 2006 Crime Andreas. All rights reserved.</p>
+    </footer>
 </body>
 </html>

@@ -1,22 +1,269 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Gangs</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <title>Gangs — Crime Andreas</title>
+    <link rel="stylesheet" href="gang.css">
 </head>
-
 <body>
+    <header>
+        <div class="header-container">
+            <div class="brand">
+                <a href="index.html"><img src="../programare/index-images/photo_2025-05-16_06-38-52-Photoroom.png" alt="Crime Andreas Logo" class="logo"></a>
+                <h1>CRIME ANDREAS</h1>
+            </div>
 
-<h1>Gangs</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="../programare/organizations.html">Organizations</a>
+                <a href="../programare/territories.html">Territories</a>
+                <a href="../programare/Gang.html">Gangs</a>
+                <a href="../programare/timline.html">Timeline</a>
+            </nav>
+        </div>
+    </header>
 
-<nav>
-<a href="../programare/index.html">Home</a>
-<a href="../programare/organizations.html">Organizations</a>
-<a href="../programare/territories.html">Territories</a>
-<a href="../programare/Gang.html">Gangs</a>
-<a href="../programare/timline.html">Timeline</a>
-</nav>
+    <main>
+        <!-- Hero Section с граффити стилем -->
+        <section class="gangs-hero">
+            <div class="hero-tag">
+                <h1 class="hero-title">STREET<span>GANGS</span></h1>
+                <div class="spray-effect"></div>
+            </div>
+            <p class="hero-subtitle">The concrete jungle never sleeps — every wall tells a story</p>
+            <div class="graffiti-decoration"></div>
+        </section>
 
-<hr>
+        <!-- Вступление про уличные банды -->
+        <section class="intro-section">
+            <div class="container">
+                <div class="intro-text">
+                    <h2>Concrete Kings</h2>
+                    <p>While the Mafia operates in penthouses and back rooms, the streets belong to the gangs. Born in the projects, raised on asphalt, these organizations control neighborhoods through sheer presence, color, and respect. Every corner, every block has its owner. Welcome to the real Los Santos.</p>
+                </div>
+            </div>
+        </section>
 
+        <!-- Три банды в уникальном стиле -->
+        <section class="gangs-showcase">
+            <!-- The Ballas -->
+            <div class="gang-feature">
+                <div class="gang-header purple">
+                    <div class="gang-title">
+                        <span class="gang-tag">SOUTH LS</span>
+                        <h2>THE BALLAS</h2>
+                    </div>
+                    <div class="gang-symbol">● ● ●</div>
+                </div>
+                
+                <div class="gang-content">
+                    <div class="gang-visual">
+                        <div class="image-frame purple-frame">
+                            <img src="gangs-images/10.png" alt="Ballas territory">
+                        </div>
+                    </div>
+                    
+                    <div class="gang-info">
+                        <div class="info-block">
+                            <h3>Purple Reign</h3>
+                            <p>The Ballas are the largest and most powerful street gang in Los Santos. Known for their signature purple bandanas and ruthless business tactics, they dominate the drug trade in the southern neighborhoods. Their war with the Grove Street Families is legendary.</p>
+                        </div>
+                        
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <span class="info-label">Colors</span>
+                                <span class="info-value purple-text">Purple</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Territory</span>
+                                <span class="info-value">Glen Park, Idlewood</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Primary Racket</span>
+                                <span class="info-value">Crack Cocaine</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Allies</span>
+                                <span class="info-value">Russian Mafia (Arms)</span>
+                            </div>
+                        </div>
+                        
+                        <div class="gang-stats">
+                            <div class="stat">
+                                <span class="stat-number">3,000+</span>
+                                <span class="stat-label">Members</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">12</span>
+                                <span class="stat-label">Turf Zones</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- The Grove Street Families -->
+            <div class="gang-feature reverse">
+                <div class="gang-header green">
+                    <div class="gang-title">
+                        <span class="gang-tag">GROVE ST.</span>
+                        <h2>GROVE STREET FAMILIES</h2>
+                    </div>
+                    <div class="gang-symbol">✧ ✧ ✧</div>
+                </div>
+                
+                <div class="gang-content">
+                    <div class="gang-visual">
+                        <div class="image-frame green-frame">
+                            <img  src="gangs-images/oVKHVxH.png" alt="Grove Street pack">
+                                 
+                    </div>
+                    
+                    <div class="gang-info">
+                        <div class="info-block">
+                            <h3>HOMETOWN LEGENDS</h3>
+                            <p>The Grove Street Families represent the old school — neighborhood pride, loyalty above all, and respect for the 'hood. Once the dominant force in Los Santos, they've been fighting to reclaim their throne from the Ballas. CJ's return changed everything.</p>
+                        </div>
+                        
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <span class="info-label">Colors</span>
+                                <span class="info-value green-text">Green</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Territory</span>
+                                <span class="info-value">Grove Street, Ganton</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Primary Racket</span>
+                                <span class="info-value">Weed, Protection</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Allies</span>
+                                <span class="info-value">The Johnson Family</span>
+                            </div>
+                        </div>
+                        
+                        <div class="gang-stats">
+                            <div class="stat">
+                                <span class="stat-number">500+</span>
+                                <span class="stat-label">Members</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">4</span>
+                                <span class="stat-label">Turf Zones</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Los Santos Vagos -->
+            <div class="gang-feature">
+                <div class="gang-header yellow">
+                    <div class="gang-title">
+                        <span class="gang-tag">EAST LS</span>
+                        <h2>LOS SANTOS VAGOS</h2>
+                    </div>
+                    <div class="gang-symbol">† † †</div>
+                </div>
+                
+                <div class="gang-content">
+                    <div class="gang-visual">
+                        <div class="image-frame yellow-frame">
+                            <img src="gangs-images/vago.jpg" alt="Vagos"> 
+                                
+                        </div>
+                    </div>
+                    
+                    <div class="gang-info">
+                        <div class="info-block">
+                            <h3>EAST SIDE RULERS</h3>
+                            <p>The Vagos control the eastern parts of Los Santos with an iron fist. Originally formed to protect Hispanic neighborhoods, they've grown into a powerful organization dealing in everything from stolen cars to weapons. Their rivalry with the Families is just business.</p>
+                        </div>
+                        
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <span class="info-label">Colors</span>
+                                <span class="info-value yellow-text">Yellow/Gold</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Territory</span>
+                                <span class="info-value">East LS, El Corona</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Primary Racket</span>
+                                <span class="info-value">Auto Theft, Smuggling</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Allies</span>
+                                <span class="info-value">Varrios Los Aztecas</span>
+                            </div>
+                        </div>
+                        
+                        <div class="gang-stats">
+                            <div class="stat">
+                                <span class="stat-number">800+</span>
+                                <span class="stat-label">Members</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">8</span>
+                                <span class="stat-label">Turf Zones</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Street Map Section -->
+        <section class="territory-map">
+            <h2>TERRITORY MAP</h2>
+            <p class="map-subtitle">Los Santos — Gang Influence Zones</p>
+            
+            <div class="map-grid">
+                <div class="zone purple-zone">
+                    <h4>BALLAS</h4>
+                    <p>Glen Park • Idlewood • South Central</p>
+                </div>
+                <div class="zone green-zone">
+                    <h4>FAMILIES</h4>
+                    <p>Grove Street • Ganton • Jefferson</p>
+                </div>
+                <div class="zone yellow-zone">
+                    <h4>VAGOS</h4>
+                    <p>East Beach • El Corona • East LS</p>
+                </div>
+                <div class="zone gray-zone">
+                    <h4>DISPUTED</h4>
+                    <p>Market • Unity Station</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gang Culture Section -->
+        <section class="culture-section">
+            <div class="culture-grid">
+                <div class="culture-card">
+                    <h3>COLORS</h3>
+                    <p>In the streets, colors mean everything. They represent loyalty, territory, and identity. Wrong color in wrong 'hood means trouble.</p>
+                </div>
+                <div class="culture-card">
+                    <h3>RESPECT</h3>
+                    <p>Respect is currency. Earn it or take it, but never lose it. Every OG has stories of those who forgot this rule.</p>
+                </div>
+                <div class="culture-card">
+                    <h3>TERRITORY</h3>
+                    <p>Every block has a owner. Corners are assets. Walls are newspapers. Streets are battlefields.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright © 2006 Crime Andreas. All rights reserved.</p>
+    </footer>
 </body>
 </html>

@@ -1,27 +1,205 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Crime Andreas</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <title>FBI — Crime Andreas</title>
+    <link rel="stylesheet" href="fbi.css">
 </head>
-
 <body>
+    <header>
+        <div class="header-container">
+            <div class="brand">
+                <a href="index.html"><img src="../programare/index-images/photo_2025-05-16_06-38-52-Photoroom.png" alt="Crime Andreas Logo" class="logo"></a>
+                <h1>CRIME ANDREAS</h1>
+            </div>
 
-<h1>CRIME ANDREAS</h1>
-<p>Underground Criminal Database — San Andreas 2006</p>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="../programare/organizations.html">Organizations</a>
+                <a href="../programare/territories.html">Territories</a>
+                <a href="../programare/Gang.html">Gangs</a>
+                <a href="../programare/timline.html">Timeline</a>
+            </nav>
+        </div>
+    </header>
 
-<nav>
-<a href="../programare/index.html">Home</a>
-<a href="../programare/organizations.html">Organizations</a>
-<a href="../programare/territories.html">Territories</a>
-<a href="../programare/vehicles.html">Vehicles</a>
-<a href="../programare/timline.html">Timeline</a>
-</nav>
- 
-<p class="position">US Department of Justice
-<br>Federal Bureau of Investigation
-<br>Criminal Investigation Division
-<br>FBI Regional Office in Los Santos
-<br>310 Park Avenue, Downtown,
-<br>Los Santos, SA, USA
-<br>to Special Agent in Charge
-Owen Harris </p>
+    <main>
+        <!-- Hero Section с правительственным стилем -->
+        <section class="fbi-hero">
+            <div class="hero-overlay"></div>
+            <div class="fbi-badge">
+                <span class="badge-text">FBI</span>
+                <span class="badge-line"></span>
+                <span class="badge-sub">FEDERAL BUREAU OF INVESTIGATION</span>
+            </div>
+            <h1 class="hero-title">OPERATION: <span class="highlight">Flint County Gap</span></h1>
+            <p class="hero-subtitle">Classified • For Official Use Only</p>
+        </section>
+
+        <!-- Статистика операций -->
+        <section class="stats-section">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-number">47</span>
+                    <span class="stat-label">Active Investigations</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">12</span>
+                    <span class="stat-label">Undercover Agents</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">6</span>
+                    <span class="stat-label">Organizations Monitored</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Surveillance</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Главный файл дела -->
+        <section class="case-file">
+            <div class="file-header">
+                <div class="file-reference">
+                    <span class="ref-label">FILE NO:</span>
+                    <span class="ref-value">SA-2005-089-AND</span>
+                </div>
+                <div class="file-reference">
+                    <span class="ref-label">CLASSIFICATION:</span>
+                    <span class="ref-value classified">TOP SECRET</span>
+                </div>
+                <div class="file-reference">
+                    <span class="ref-label">DATE:</span>
+                    <span class="ref-value">SPRING 2005</span>
+                </div>
+            </div>
+
+            <div class="file-body">
+                <h2 class="file-title">PRELIMINARY INVESTIGATION: PALMINTERI FAMILY / GRECO CREW</h2>
+                
+                <!-- Информационная панель -->
+                <div class="info-panel">
+                    <div class="info-row">
+                        <span class="info-label">SUBJECT:</span>
+                        <span class="info-value">William Greco / Eddie Pugliese</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">AFFILIATION:</span>
+                        <span class="info-value">Palminteri Organized Crime Family</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">LOCATION:</span>
+                        <span class="info-value">Los Santos · East Vinewood · North Central</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">STATUS:</span>
+                        <span class="info-value status-active">ACTIVE INVESTIGATION</span>
+                    </div>
+                </div>
+
+                <!-- Текст расследования -->
+                <div class="investigation-text">
+                    <h3>EXECUTIVE SUMMARY</h3>
+                    <p>The Federal Bureau of Investigation has maintained active monitoring of Italian-American organized crime families operating within the state of San Andreas for several decades. Recent intelligence indicates significant shifts in the power structure, particularly concerning the Palminteri family's expansion into Los Santos and Las Venturas territories.</p>
+                    
+                    <p>Of particular interest is the appointment of William Greco, formerly a soldier representing family interests in San Fierro, to the position of captain overseeing newly formed operations in Los Santos. This promotion, authorized by de facto family boss Dante Visconti, represents a strategic move to consolidate control over North Central and East Los Santos — areas previously characterized by fragmented criminal activity.</p>
+
+                    <!-- Блок с уликами -->
+                    <div class="evidence-box">
+                        <h4>EVIDENCE LOG #E-1089</h4>
+                        <p>Wiretap intercepts confirm Greco's crew composition includes transferred mobsters from San Fierro operations and select soldiers from the Di Palma crew. Business interests in East Vinewood have been allocated to facilitate money laundering operations.</p>
+                        <div class="evidence-meta">
+                            <span>SOURCE: CI-7</span>
+                            <span>DATE: 03.15.2005</span>
+                            <span>VERIFIED: YES</span>
+                        </div>
+                    </div>
+
+                    <h3>PERSONNEL ASSESSMENT</h3>
+                    <p><strong>GRECO, William</strong> — Subject displays complex psychological profile. Intelligence indicates combination of loyalty to Palminteri family alongside significant personal ambition. Prior service in San Fierro demonstrated operational competence. However, field agents report indicators of megalomania and duplicitous behavior that may present future exploitation opportunities.</p>
+                    
+                    <p><strong>PUGLIESE, Eddie</strong> — Designated as Greco's underboss for Los Santos operations. Recruitment appears to have occurred through direct personal appeal from Greco. Subject previously maintained lower profile within family structure but possesses strong operational connections. Considered vulnerable to pressure due to family ties within jurisdiction.</p>
+                </div>
+
+                <!-- Фотографии наблюдения -->
+                <div class="surveillance-grid">
+                    <div class="surveillance-card">
+                        <img src="Fbi-images/oper1.png" alt="Surveillance photo" onerror="this.onerror=null; this.src='https://via.placeholder.com/400x300?text=SURVEILLANCE+PHOTO+A';">
+                        <div class="surveillance-footer">
+                            <span>PHOTO #A-112</span>
+                            <span>East Los Santos</span>
+                        </div>
+                    </div>
+                    <div class="surveillance-card">
+                        <img src="Fbi-images/oper2.png" alt="Surveillance photo" onerror="this.onerror=null; this.src='https://via.placeholder.com/400x300?text=SURVEILLANCE+PHOTO+B';">
+                        <div class="surveillance-footer">
+                            <span>PHOTO #A-113</span>
+                            <span>East Vinewood</span>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>ORGANIZATIONAL ANALYSIS</h3>
+                <p>The Palminteri family's expansion strategy follows established patterns observed in similar organized crime enterprises. Dante Visconti's decision to install Greco as captain represents a calculated risk — selecting an individual with demonstrated loyalty while providing opportunity for advancement. The allocation of legitimate business interests in East Vinewood provides necessary cover for illicit activities while generating taxable income streams.</p>
+
+                <p>Federal monitoring indicates the Greco crew's operational focus will encompass traditional organized crime activities including loansharking, illegal gambling, and construction industry infiltration. However, intelligence suggests potential expansion into narcotics distribution despite traditional family prohibitions — a development that would significantly increase both revenue and federal interest.</p>
+
+                <!-- Блок с оперативной информацией -->
+                <div class="intel-bulletin">
+                    <h4>FIELD INTELLIGENCE BULLETIN #F-2045</h4>
+                    <ul>
+                        <li><strong>OBSERVED:</strong> Greco and Pugliese meeting at East Vinewood location</li>
+                        <li><strong>FREQUENCY:</strong> Multiple meetings weekly</li>
+                        <li><strong>ASSESSMENT:</strong> Operational planning phase ongoing</li>
+                        <li><strong>RECOMMENDATION:</strong> Continue surveillance; consider asset recruitment</li>
+                    </ul>
+                </div>
+
+                <h3>FUTURE PROJECTIONS</h3>
+                <p>Based on available intelligence, the Greco crew represents a significant escalation of Palminteri family presence in Los Santos. Their success or failure will likely determine the family's long-term position within the San Andreas organized crime hierarchy. Federal resources dedicated to this investigation are commensurate with the threat level.</p>
+
+                <p>Of particular concern is Greco's demonstrated ambition and potential for independent action. Should he successfully establish operations while pursuing personal objectives, the resulting power consolidation could prove more difficult to disrupt than traditional family structures.</p>
+
+                <!-- Подпись агента -->
+                <div class="agent-signature">
+                    <div class="signature-line">
+                        <span class="sig-label">Respectfully submitted,</span>
+                        <span class="sig-name">Special Agent J. Mitchell</span>
+                    </div>
+                    <div class="signature-line">
+                        <span class="sig-label">Approved,</span>
+                        <span class="sig-name">Supervisory SA R. Coleman</span>
+                    </div>
+                    <div class="signature-date">03.22.2005</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Связанные дела -->
+        <section class="related-cases">
+            <h3 class="related-title">RELATED INVESTIGATIONS</h3>
+            <div class="cases-grid">
+                <div class="case-card">
+                    <h4>PALMINTERI FAMILY</h4>
+                    <p>OC investigation #87-4156</p>
+                </div>
+                <div class="case-card">
+                    <h4>DI PALMA CREW</h4>
+                    <p>San Fierro field office</p>
+                </div>
+                <div class="case-card">
+                    <h4>VISCONTI WIRETAP</h4>
+                    <p>Title III authorization</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright © 2006 Crime Andreas. All rights reserved.</p>
+    </footer>
+</body>
+</html>

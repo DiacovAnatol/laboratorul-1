@@ -1,0 +1,203 @@
+/* =========================
+   ОСНОВНЫЕ НАСТРОЙКИ
+========================= */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0f0f0f;
+    color: #e0e0e0;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Заголовки */
+h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 1px;
+}
+
+/* Текст */
+p {
+    font-weight: 300;
+    line-height: 1.6;
+    color: #aaa;
+}
+
+/* Обёртка для всего контента */
+.wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* =========================
+   ШАПКА САЙТА
+========================= */
+
+header {
+    background-color: #111;
+    border-bottom: 2px solid #8b0000;
+    padding: 12px 40px;
+}
+
+/* Контейнер шапки */
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Бренд (логотип + название) */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Логотип */
+.logo {
+    width: 120px;
+    height: auto;
+    transition: opacity 0.2s ease;
+}
+
+.logo:hover {
+    opacity: 0.8;
+}
+
+/* Название сайта */
+header h1 {
+    margin: 0;
+    font-size: 22px;
+    color: #fcfcfc;
+}
+
+/* Навигация */
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #e0e0e0;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+nav a:hover {
+    color: #c40000;
+}
+
+/* =========================
+   ОСНОВНОЙ КОНТЕНТ
+========================= */
+
+main {
+    flex: 1;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    width: 100%;
+}
+
+/* =========================
+   СПИСОК ОРГАНИЗАЦИЙ
+========================= */
+
+.org-list {
+    background-color: #141414;
+    padding: 40px;
+    border-left: 4px solid #8b0000;
+}
+
+.org-list h2 {
+    color: #c40000;
+    font-size: 36px;
+    margin-top: 0;
+    margin-bottom: 30px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+    padding-bottom: 15px;
+}
+
+/* Сетка организаций */
+.org-grid {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Карточка организации */
+.org-card {
+    flex: 1;
+    min-width: 280px;
+    max-width: 350px;
+    background-color: #1a1a1a;
+    padding: 30px 25px;
+    text-decoration: none;
+    color: #e0e0e0;
+    border: 1px solid #222;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.org-card h3 {
+    margin: 0 0 12px 0;
+    color: #c40000;
+    font-size: 24px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+/* Красная линия под названием */
+.org-card h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 25%;
+    width: 50%;
+    height: 1px;
+    background-color: #8b0000;
+    transition: width 0.3s ease;
+}
+
+.org-card span {
+    font-size: 14px;
+    color: #888;
+    line-height: 1.5;
+}
+
+/* Эффекты при наведении */
+.org-card:hover {
+    border-color: #8b0000;
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px -5px rgba(139, 0, 0, 0.3);
+    background-color: #1f1f1f;
+}
+
+.org-card:hover h3::after {
+    width: 70%;
+    left: 15%;
+}
+
+/* =========================
+   ПОДВАЛ
+========================= */
+
+footer {
+    background-color: #111;
+    color: #777;
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid #8b0000;
+    margin-top: auto;
+}
+
+
+

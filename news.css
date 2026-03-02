@@ -1,0 +1,342 @@
+/* =========================
+   ОСНОВНЫЕ НАСТРОЙКИ
+========================= */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0f0f0f;
+    color: #e0e0e0;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Заголовки */
+h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 1px;
+}
+
+/* Текст */
+p {
+    font-weight: 300;
+    line-height: 1.7;
+    color: #b0b0b0;
+    font-size: 16px;
+}
+
+/* =========================
+   ШАПКА САЙТА
+========================= */
+
+header {
+    background-color: #111;
+    border-bottom: 2px solid #8b0000;
+    padding: 12px 40px;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 120px;
+    height: auto;
+    transition: opacity 0.2s ease;
+}
+
+.logo:hover {
+    opacity: 0.8;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 22px;
+    color: #fcfcfc;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #e0e0e0;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+nav a:hover {
+    color: #c40000;
+}
+
+/* =========================
+   ОСНОВНОЙ КОНТЕНТ
+========================= */
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* =========================
+   ГЕРОЙ
+========================= */
+
+.news-hero {
+    position: relative;
+    height: 300px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    background-image: url('news-images/1768934865870.png');
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(0,0,0,0.9) 0%, rgba(139,0,0,0.4) 100%);
+}
+
+.hero-title {
+    position: relative;
+    font-size: 56px;
+    margin: 0;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    z-index: 1;
+    letter-spacing: 3px;
+}
+
+.hero-subtitle {
+    position: relative;
+    font-size: 16px;
+    color: #ccc;
+    letter-spacing: 2px;
+    z-index: 1;
+}
+
+/* =========================
+   ГЛАВНАЯ СТАТЬЯ
+========================= */
+
+.featured-article {
+    background-color: #111;
+    border-left: 4px solid #8b0000;
+    padding: 40px;
+    margin-bottom: 60px;
+}
+
+.article-header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #222;
+}
+
+.article-date {
+    display: inline-block;
+    font-size: 14px;
+    color: #888;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.article-title {
+    font-size: 48px;
+    color: #c40000;
+    margin: 0 0 10px 0;
+    letter-spacing: 2px;
+}
+
+.article-location {
+    font-size: 14px;
+    color: #777;
+    font-style: italic;
+}
+
+.article-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.article-paragraph {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #bbb;
+}
+
+.article-paragraph p {
+    margin: 0 0 20px 0;
+}
+
+.article-paragraph p:last-child {
+    margin-bottom: 0;
+}
+
+/* =========================
+   ИЗОБРАЖЕНИЯ В СТАТЬЕ
+========================= */
+
+.article-image {
+    margin: 20px 0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.article-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    transition: transform 0.5s ease;
+}
+
+.article-image:hover img {
+    transform: scale(1.02);
+}
+
+.image-caption {
+    font-size: 13px;
+    color: #777;
+    text-align: center;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* =========================
+   ЦИТАТА
+========================= */
+
+.quote-block {
+    margin: 30px 0;
+    padding: 30px 40px;
+    background-color: #1a1a1a;
+    border-left: 4px solid #8b0000;
+    font-style: italic;
+}
+
+.quote-block p {
+    font-size: 20px;
+    color: #c40000;
+    font-family: 'Playfair Display', serif;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* =========================
+   ТЕКСТ С ИЗОБРАЖЕНИЕМ СБОКУ
+========================= */
+
+.article-paragraph.with-side-image {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.text-content {
+    flex: 2;
+}
+
+.side-image {
+    flex: 1;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.side-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: 8px;
+    transition: transform 0.5s ease;
+}
+
+.side-image:hover img {
+    transform: scale(1.05);
+}
+
+/* =========================
+   СВЯЗАННЫЕ СТАТЬИ
+========================= */
+
+.related-articles {
+    margin-bottom: 60px;
+    background-color: #141414;
+    padding: 30px;
+    border-left: 4px solid #8b0000;
+}
+
+.related-title {
+    text-align: center;
+    font-size: 24px;
+    color: #c40000;
+    margin-top: 0;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+.related-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.related-card {
+    background-color: #1a1a1a;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #222;
+    transition: all 0.3s ease;
+}
+
+.related-card:hover {
+    transform: translateY(-3px);
+    border-color: #8b0000;
+}
+
+.related-card h4 {
+    margin: 0 0 10px 0;
+    color: #e0e0e0;
+    font-size: 16px;
+}
+
+.related-card p {
+    margin: 0;
+    font-size: 13px;
+    color: #888;
+}
+
+/* =========================
+   ПОДВАЛ
+========================= */
+
+footer {
+    background-color: #111;
+    color: #777;
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid #8b0000;
+    margin-top: 40px;
+}

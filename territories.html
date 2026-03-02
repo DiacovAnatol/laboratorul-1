@@ -1,26 +1,225 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Territories</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <title>Territories — Crime Andreas</title>
+    <link rel="stylesheet" href="territories.css">
 </head>
-
 <body>
+    <header>
+        <div class="header-container">
+            <div class="brand">
+                <a href="index.html"><img src="../programare/index-images/photo_2025-05-16_06-38-52-Photoroom.png" alt="Crime Andreas Logo" class="logo"></a>
+                <h1>CRIME ANDREAS</h1>
+            </div>
 
-<h1>Territories</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="../programare/organizations.html">Organizations</a>
+                <a href="../programare/territories.html">Territories</a>
+                <a href="../programare/Gang.html">Gangs</a>
+                <a href="../programare/timline.html">Timeline</a>
+            </nav>
+        </div>
+    </header>
 
-<nav>
-<a href="index.html">Home</a>
-</nav>
+    <main>
+        <!-- Hero Section с картой -->
+        <section class="territories-hero">
+            <div class="hero-overlay"></div>
+            <h1 class="hero-title">TERRITORIES</h1>
+            <p class="hero-subtitle">Every inch of Los Santos belongs to someone</p>
+        </section>
 
-<hr>
+        <!-- Статистика территорий -->
+        <section class="stats-section">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-number">23</span>
+                    <span class="stat-label">Controlled Districts</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">5</span>
+                    <span class="stat-label">Major Organizations</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">12</span>
+                    <span class="stat-label">Disputed Zones</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Turf Wars</span>
+                </div>
+            </div>
+        </section>
 
-<ul>
-<li>Los Santos</li>
-<li>San Fierro</li>
-<li>Las Venturas</li>
-<li>Chinatown</li>
-<li>Ocean Docks</li>
-</ul>
+        <!-- Основные районы -->
+        <section class="districts-section">
+            <h2 class="section-title">LOS SANTOS DISTRICTS</h2>
+            <p class="section-subtitle">Where power meets the pavement</p>
 
+            <!-- Portland -->
+            <div class="district-card">
+                <div class="district-header">
+                    <h3>OCEAN DOCKS</h3>
+                    <span class="district-tag">Industrial Heart</span>
+                </div>
+                <div class="district-content">
+                    <div class="district-info">
+                        <div class="info-row">
+                            <span class="info-label">Controlled by:</span>
+                            <span class="info-value">La Cosa Nostra / Capasso Familly</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Main Rackets:</span>
+                            <span class="info-value">Docks • Warehouses • Smuggling</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Turf Status:</span>
+                            <span class="info-value status-stable">Stable</span>
+                        </div>
+                        <p class="district-description">
+                            The industrial backbone of Los Santos. The docks bring in everything — legal and illegal. 
+                            Capasso family has deep roots here, controlling the flow of goods and the longshoremen's union.
+                        </p>
+                    </div>
+                    <div class="district-image">
+                        <img src="territories-images/port.png" alt="Ocean Docks">
+    
+                            
+                    </div>
+                </div>
+            </div>
+
+            <!-- Staunton Island -->
+            <div class="district-card">
+                <div class="district-header">
+                    <h3>Market</h3>
+                    <span class="district-tag">Financial District</span>
+                </div>
+                <div class="district-content reverse">
+                    <div class="district-info">
+                        <div class="info-row">
+                            <span class="info-label">Controlled by:</span>
+                            <span class="info-value">Russian Brigade</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Main Rackets:</span>
+                            <span class="info-value">Money Laundering • Real Estate • Loansharking</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Turf Status:</span>
+                            <span class="info-value status-tense">Tense</span>
+                        </div>
+                        <p class="district-description">
+                            The business center of Los Santos. Skyscrapers hide dirty money. The Mafia 
+                            family constantly battle for control over the casino district and financial institutions.
+                        </p>
+                    </div>
+                    <div class="district-image">
+                        <img src="territories-images/market.png" alt="Market">
+                </div>
+            </div>
+
+            <!-- Shoreside Vale -->
+            <div class="district-card">
+                <div class="district-header">
+                    <h3>Rodeo</h3>
+                    <span class="district-tag">Suburban Battleground</span>
+                </div>
+                <div class="district-content">
+                    <div class="district-info">
+                        <div class="info-row">
+                            <span class="info-label">Controlled by:</span>
+                            <span class="info-value">Russian Mafia • Capasso Family</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Main Rackets:</span>
+                            <span class="info-value">Drug Labs • Auto Theft • Arms Deals</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Turf Status:</span>
+                            <span class="info-value status-war">Active Warzone</span>
+                        </div>
+                        <p class="district-description">
+                            Quiet suburbs with a dark secret. The hills hide meth labs and stash houses. 
+                            The Russian Mafia and Colombian Cartel fight nightly for control of the drug trade routes.
+                        </p>
+                    </div>
+                    <div class="district-image">
+                        <img src="territories-images/rodeo.png" alt="Rodeo">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Little Petersburg -->
+            <div class="district-card">
+                <div class="district-header">
+                    <h3>LITTLE PETERSBURG</h3>
+                    <span class="district-tag">Russian Enclave</span>
+                </div>
+                <div class="district-content reverse">
+                    <div class="district-info">
+                        <div class="info-row">
+                            <span class="info-label">Controlled by:</span>
+                            <span class="info-value">Russian Mafia (Bratva)</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Main Rackets:</span>
+                            <span class="info-value">Protection • Illegal Gambling • Arms</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Turf Status:</span>
+                            <span class="info-value status-unstable">Unstable</span>
+                        </div>
+                        <p class="district-description">
+                            The heart of Russian organized crime in Liberty City. After Moskvich's arrest, power struggles 
+                            between Uralsky and Voronov have turned the streets bloody. Every night brings new violence.
+                        </p>
+                    </div>
+                    <div class="district-image">
+                        <img src="territories-images/Piter.png" alt="Little Petersburg">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Карта влияния -->
+        <section class="influence-map">
+            <h2 class="section-title">CURRENT INFLUENCE MAP</h2>
+            <div class="map-grid">
+                <div class="map-zone" style="border-left-color: #000000;">
+                    <h4>CAPASSO FAMILY</h4>
+                    <p>Ocean Docks • East Los Santos Auto Service • Temple office</p>
+                </div>
+                <div class="map-zone" style="border-left-color: #470505;">
+                    <h4>WOJCIK BRIGADE</h4>
+                    <p>Little Petersburg • Market • GYM "Pantera"</p>
+                </div>
+                <div class="map-zone" style="border-left-color: #dfe21d;">
+                    <h4>VAGOS GANG</h4>
+                    <p>Diosa • East Los Santos</p>
+                </div>
+                <div class="map-zone" style="border-left-color: #ee0cd0;">
+                    <h4>BALLAS GANG</h4>
+                    <p>Idlewood • Jefferson</p>
+                </div>
+                <div class="map-zone" style="border-left-color: #220101;">
+                    <h4>PROFACI FAMILY</h4>
+                    <p>Maldini Disposal • Meat House</p>
+                </div>
+                <div class="map-zone disputed">
+                    <h4>DISPUTED</h4>
+                    <p>Industrial Harbor • Santa Maria Beach • Airport</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright © 2006 Crime Andreas. All rights reserved.</p>
+    </footer>
 </body>
 </html>

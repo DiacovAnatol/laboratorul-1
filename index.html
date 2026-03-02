@@ -1,37 +1,70 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <title>Crime Andreas</title>
+<link rel="stylesheet" href="index.css">
 </head>
 
 <body>
+<header>
+    <div class="header-container">
+        <div class="brand">
+           <a href="index.html"><img src="../programare/index-images/photo_2025-05-16_06-38-52-Photoroom.png" alt="Crime Andreas Logo" class="logo"></a>
+            <h1>CRIME ANDREAS</h1>
+        </div>
 
-<h1>CRIME ANDREAS</h1>
-<p>Underground Criminal Database — San Andreas 2006</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="../programare/organizations.html">Organizations</a>
+            <a href="../programare/territories.html">Territories</a>
+            <a href="../programare/Gang.html">Gangs</a>
+            <a href="../programare/timline.html">Timeline</a>
+        </nav>
+    </div>
+</header>
+<main>
+<section class="welcome-section">
+    <h2>Welcome</h2>
+    <p class="welcome-text">
+        This archive documents criminal organizations operating across San Andreas.
+    </p>
 
-<nav>
-<a href="index.html">Home</a>
-<a href="../programare/organizations.html">Organizations</a>
-<a href="../programare/territories.html">Territories</a>
-<a href="../programare/Gang.html">Gangs</a>
-<a href="../programare/timline.html">Timeline</a>
-</nav>
+    <div class="org-container">
+        <a href="../programare/lcn.html" class="org-card">
+            <h3>La Cosa Nostra</h3>
+            <span>Italian-American Crime Syndicate</span>
+        </a>
 
-<hr>
+        <a href="../programare/russian.html" class="org-card">
+            <h3>Russian Mafia</h3>
+            <span>Eastern Criminal Network</span>
+        </a>
+    </div>
+</section>
+<h1 class="lat-news">LATEST NEWS</h1>
 
-<h2>Welcome</h2>
-<p>This archive documents criminal organizations operating across San Andreas.</p>
+<div class="news-card">
+    <img src="../programare/index-images/greco-news.png" alt="Greco Crew" class="news-image">
 
-<ul>
-<li><a href="../programare/lcn.html">La Cosa Nostra</a></li>
-<li><a href="../programare/russian.html">Russian Mafia</a></li>
-</ul>
+    <div class="news-content">
+        <h3>The Greco Crew</h3>
+        <p>New criminal group emerging in Los Santos. Authorities report increased activity in East LS.</p>
+        <a href="../programare/news.html" class="read-more">Read More</a>
+    </div>
+</div>
 
-<h1>LATER NEWS</h1>
-<p> The Greco Crew - new problem of the Los Santos</p>
-<a href="../programare/news.html"><button>Read More</button></a>
-<p> Red - County activity, a new  FBI investigation</p>
-<a href="../programare/FBI.html"><button>Read More</button></a>
+<div class="news-card">
+    <img src="../programare/index-images/fbi -news.jpg" alt="FBI Investigation" class="news-image">
+
+    <div class="news-content">
+        <h3>Red County Investigation</h3>
+        <p>Federal agents begin investigation into underground operations across rural territories.</p>
+        <a href="../programare/FBI.html" class="read-more">Read More</a>
+    </div>
+</div>
+</main>
+
 <footer>
 <p>Copyright © 2006 Crime Andreas. All rights reserved.</p>
 </footer>

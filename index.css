@@ -1,0 +1,220 @@
+/* =========================
+   GLOBAL
+========================= */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0f0f0f;
+    color: #e0e0e0;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Заголовки */
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 1px;
+}
+
+p {
+    font-weight: 300;
+}
+
+/* HEADER */
+header {
+    background-color: #111;
+    border-bottom: 2px solid #8b0000;
+    padding: 12px 40px;
+}
+
+/* Общий контейнер */
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Бренд (логотип + название) */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Логотип */
+.logo {
+    width: 120px;   /* компактный размер */
+    height: auto;
+}
+
+/* Название */
+header h1 {
+    margin: 0;
+    font-size: 22px;
+    color: #fcfcfc;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #e0e0e0;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+nav a:hover {
+    color: #c40000;
+}
+
+/* =========================
+   MAIN
+========================= */
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* =========================
+   WELCOME SECTION
+========================= */
+
+.welcome-section {
+    background-color: #141414;
+    padding: 40px;
+    border-left: 4px solid #8b0000;
+    margin-bottom: 50px;
+}
+
+.welcome-section h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #c40000;
+    margin-top: 0;
+}
+
+.welcome-text {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+/* Организации */
+.org-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.org-card {
+    flex: 1;
+    min-width: 220px;
+    background-color: #1a1a1a;
+    padding: 25px;
+    text-decoration: none;
+    color: #e0e0e0;
+    border: 1px solid #222;
+    transition: 0.3s ease;
+}
+
+.org-card h3 {
+    margin: 0 0 8px;
+    color: #c40000;
+}
+
+.org-card span {
+    font-size: 13px;
+    color: #888;
+}
+
+.org-card:hover {
+    border-color: #8b0000;
+    transform: translateY(-4px);
+}
+
+/* =========================
+   NEWS
+========================= */
+
+.lat-news {
+    text-align: center;
+    font-size: 28px;
+    color: #c40000;
+}
+
+.news-card {
+    display: flex;
+    background-color: #151515;
+    margin: 30px 0;
+    border-left: 4px solid #8b0000;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.news-image {
+    width: 250px;
+    height: 170px;
+    object-fit: cover;
+}
+
+.news-content {
+    padding: 20px;
+}
+
+.news-content h3 {
+    margin-top: 0;
+    color: #c40000;
+}
+
+.news-content p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 18px;
+    background-color: #8b0000;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.read-more:hover {
+    background-color: #c40000;
+}
+
+
+
+.image-placeholder img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 20px 30px -10px rgba(0,0,0,0.6);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #111;
+    color: #777;
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid #8b0000;
+    margin-top: 60px;
+}
