@@ -97,7 +97,7 @@ main {
     height: 300px;
     margin-top: 30px;
     margin-bottom: 50px;
-    background-image: url('news-images/1768934865870.png');
+    background-image: url('../images/news-images/1768934865870.png');
     background-size: cover;
     background-position: center;
     border-radius: 12px;
@@ -339,4 +339,33 @@ footer {
     padding: 20px;
     border-top: 2px solid #8b0000;
     margin-top: 40px;
+}
+  
+
+/* =========================
+   ФИКСИРОВАННАЯ ШАПКА
+========================= */
+
+header {
+    background-color: #111;
+    border-bottom: 2px solid #8b0000;
+    padding: 12px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(0px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    transition: all 0.3s ease;
+}
+
+/* Эффект уплотнения при скролле */
+header.scrolled {
+    padding: 8px 40px;
+    background-color: #0a0a0a;
+    border-bottom-color: #c40000;
+}
+
+/* Добавляем отступ для основного контента, чтобы он не прятался под шапкой */
+main {
+    padding-top: 20px;
 }

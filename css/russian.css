@@ -51,6 +51,11 @@ header {
 .logo {
     width: 120px;
     height: auto;
+    transition: opacity 0.2s ease;
+}
+
+.logo:hover {
+    opacity: 0.8;
 }
 
 /* Название сайта */
@@ -87,21 +92,13 @@ main {
     padding: 0 20px;
 }
 
-/* Заголовок страницы */
-main h1 {
-    text-align: center;
-    font-size: 38px;
-    margin-top: 40px;
-    margin-bottom: 20px;
-}
-
 /* =========================
    ГЕРОЙ (ШАПКА СТРАНИЦЫ)
 ========================= */
 
 .org-hero {
     position: relative;
-    background-image: url(lcn-images/P7ozA5s.png);
+    background-image: url('../images/russian-images/3P9QboR.jpg');
     background-size: cover;
     background-position: center;
     height: 400px;
@@ -122,7 +119,7 @@ main h1 {
     left: 0;
     width: 100%;
     height: 100%;
-    background: linear-gradient(135deg, rgba(0,0,0,0.9) 0%, rgba(7, 5, 5, 0.3) 100%);
+    background: linear-gradient(135deg, rgba(0,0,0,0.9) 0%, rgba(0, 0, 0, 0.4) 100%);
 }
 
 /* Заголовок в герое */
@@ -171,7 +168,8 @@ main h1 {
 .description-text h2,
 .structure-content h3,
 .activities-content h3,
-.related-gangs h3 {
+.related-gangs h3,
+.key-figures h3 {
     color: #c40000;
     font-size: 32px;
     margin-top: 0;
@@ -180,7 +178,8 @@ main h1 {
 }
 
 .structure-content h3,
-.activities-content h3 {
+.activities-content h3,
+.key-figures h3 {
     font-size: 28px;
 }
 
@@ -252,6 +251,61 @@ main h1 {
 }
 
 /* =========================
+   КЛЮЧЕВЫЕ ФИГУРЫ
+========================= */
+
+.key-figures {
+    margin-top: 60px;
+    background-color: #141414;
+    padding: 40px;
+    border-left: 4px solid #8b0000;
+}
+
+.key-figures h3 {
+    text-align: center;
+    margin-top: 0;
+}
+
+/* Сетка фигур */
+.figures-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+/* Карточка фигуры */
+.figure-card {
+    flex: 1;
+    min-width: 220px;
+    background-color: #1a1a1a;
+    padding: 25px;
+    border: 1px solid #222;
+    transition: 0.3s ease;
+    border-radius: 8px;
+}
+
+.figure-card h4 {
+    margin: 0 0 10px 0;
+    color: #c40000;
+    font-size: 18px;
+}
+
+.figure-card p {
+    font-size: 13px;
+    color: #888;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.figure-card:hover {
+    border-color: #8b0000;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.6);
+    background-color: #1f1f1f;
+}
+
+/* =========================
    СВЯЗАННЫЕ ГРУППИРОВКИ
 ========================= */
 
@@ -318,3 +372,51 @@ footer {
     margin-top: 60px;
 }
 
+/* =========================
+   ФИКСИРОВАННАЯ ШАПКА
+========================= */
+
+header {
+    background-color: #111;
+    border-bottom: 2px solid #8b0000;
+    padding: 12px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    transition: all 0.3s ease;
+}
+
+header.scrolled {
+    padding: 8px 40px;
+    background-color: #0a0a0a;
+    border-bottom-color: #c40000;
+}
+
+main {
+    padding-top: 20px;
+}
+
+/* =========================
+   ДОПОЛНИТЕЛЬНЫЙ ЭФФЕКТ ДЛЯ ТЕРМИНОВ
+========================= */
+
+.role {
+    transition: text-shadow 0.3s ease;
+    cursor: help;
+}
+
+/* Эффект мерцания для штампа */
+@keyframes stampGlow {
+    0%, 100% {
+        opacity: 0.8;
+    }
+    50% {
+        opacity: 1;
+        text-shadow: 0 0 5px rgba(139, 0, 0, 0.5);
+    }
+}
+
+.stamp-confidential {
+    animation: stampGlow 3s ease-in-out infinite;
+}
