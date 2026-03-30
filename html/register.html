@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <title>Register — Crime Andreas</title>
+    <link rel="stylesheet" href="../css/register.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="brand">
+                <a href="../index.html"><img src="../images/index-images/photo_2025-05-16_06-38-52-Photoroom.png" alt="Crime Andreas Logo" class="logo"></a>
+                <h1>CRIME ANDREAS</h1>
+            </div>
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="organizations.html">Organizations</a>
+                <a href="territories.html">Territories</a>
+                <a href="Gang.html">Gangs</a>
+                <a href="timline.html">Timeline</a>
+                <a href="register.html" class="active">Register</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="register-hero">
+            <div class="hero-overlay"></div>
+            <h1 class="hero-title">REGISTER</h1>
+            <p class="hero-subtitle">Join the Criminal Database</p>
+        </section>
+
+        <section class="register-form-section">
+            <div class="form-container">
+                <div class="form-header">
+                    <div class="form-icon">⚠️</div>
+                    <h2>CLASSIFIED ACCESS</h2>
+                    <p>Fill out the form to request access to the archive</p>
+                </div>
+
+                <form id="registerForm" action="../php/register.php" method="POST">
+                    <!-- Имя -->
+                    <div class="form-group">
+                        <label for="username">Username *</label>
+                        <input type="text" id="username" name="username" required>
+                        <span class="error-message" id="usernameError"></span>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+
+                    <!-- Пароль -->
+                    <div class="form-group">
+                        <label for="password">Password *</label>
+                        <input type="password" id="password" name="password" required>
+                        <span class="error-message" id="passwordError"></span>
+                        <div class="password-strength" id="passwordStrength"></div>
+                    </div>
+
+                    <!-- Подтверждение пароля -->
+                    <div class="form-group">
+                        <label for="confirm_password">Confirm Password *</label>
+                        <input type="password" id="confirm_password" name="confirm_password" required>
+                        <span class="error-message" id="confirmError"></span>
+                    </div>
+
+                    <!-- Роль -->
+                    <div class="form-group">
+                        <label for="role">Access Level *</label>
+                        <select id="role" name="role">
+                            <option value="user">Standard User</option>
+                            <option value="researcher">Researcher</option>
+                            <option value="analyst">Analyst</option>
+                        </select>
+                    </div>
+
+                    <!-- Секретный код -->
+                    <div class="form-group">
+                        <label for="secret_code">Secret Code (Optional)</label>
+                        <input type="text" id="secret_code" name="secret_code" placeholder="Enter invitation code if you have one">
+                    </div>
+
+                    <!-- Чекбокс согласия -->
+                    <div class="form-group checkbox">
+                        <label>
+                            <input type="checkbox" id="terms" name="terms" required>
+                            I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+                        </label>
+                    </div>
+
+                    <!-- Кнопка отправки -->
+                    <button type="submit" class="register-btn">REGISTER</button>
+                    
+                    <div class="form-footer">
+                        <p>Already have an account? <a href="login.html">Login here</a></p>
+                    </div>
+                </form>
+
+                <div id="formMessage" class="form-message"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright © 2006 Crime Andreas. All rights reserved.</p>
+    </footer>
+
+    <script src="../js/register.js"></script>
+</body>
+</html>
