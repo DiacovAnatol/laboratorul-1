@@ -1,6 +1,5 @@
 /**
  * Crime Andreas - Регистрация
- * Валидация формы и отправка данных
  */
 
 document.addEventListener('DOMContentLoaded', function() {
@@ -13,11 +12,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const termsCheckbox = document.getElementById('terms');
     const formMessage = document.getElementById('formMessage');
     
-    // =========================
-    // ВАЛИДАЦИЯ ПОЛЕЙ
-    // =========================
-    
-    // Валидация username
+    // Валидация
     usernameInput.addEventListener('blur', function() {
         const username = this.value.trim();
         const errorSpan = document.getElementById('usernameError');
@@ -25,19 +20,12 @@ document.addEventListener('DOMContentLoaded', function() {
         if (username.length < 3) {
             errorSpan.textContent = 'Username must be at least 3 characters';
             this.classList.add('error');
-        } else if (username.length > 20) {
-            errorSpan.textContent = 'Username must be less than 20 characters';
-            this.classList.add('error');
-        } else if (!/^[a-zA-Z0-9_]+$/.test(username)) {
-            errorSpan.textContent = 'Only letters, numbers and underscore allowed';
-            this.classList.add('error');
         } else {
             errorSpan.textContent = '';
             this.classList.remove('error');
         }
     });
     
-    // Валидация email
     emailInput.addEventListener('blur', function() {
         const email = this.value.trim();
         const errorSpan = document.getElementById('emailError');
@@ -52,7 +40,6 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     });
     
-    // Индикатор сложности пароля
     passwordInput.addEventListener('input', function() {
         const password = this.value;
         const strengthDiv = document.getElementById('passwordStrength');
@@ -74,7 +61,6 @@ document.addEventListener('DOMContentLoaded', function() {
             strengthDiv.classList.add('strong');
         }
         
-        // Проверка подтверждения
         if (confirmInput.value) {
             checkPasswordMatch();
         }
@@ -98,52 +84,28 @@ document.addEventListener('DOMContentLoaded', function() {
     
     confirmInput.addEventListener('input', checkPasswordMatch);
     
-    // =========================
-    // ОТПРАВКА ФОРМЫ
-    // =========================
-    
+    // Отправка формы
     form.addEventListener('submit', async function(e) {
         e.preventDefault();
         
-        // Проверяем все поля
-        let isValid = true;
+        formMessage.textContent = 'Processing...';
+        formMessage.className = 'form-message';
         
-        if (usernameInput.value.trim().length < 3) {
-            document.getElementById('usernameError').textContent = 'Username required (min 3 chars)';
-            usernameInput.classList.add('error');
-            isValid = false;
-        }
-        
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailInput.value.trim())) {
-            document.getElementById('emailError').textContent = 'Valid email required';
-            emailInput.classList.add('error');
-            isValid = false;
-        }
-        
-        if (passwordInput.value.length < 6) {
-            document.getElementById('passwordError').textContent = 'Password must be at least 6 characters';
-            passwordInput.classList.add('error');
-            isValid = false;
-        }
-        
-        if (!checkPasswordMatch()) {
-            isValid = false;
-        }
-        
-        if (!termsCheckbox.checked) {
-            formMessage.textContent = 'You must agree to the Terms of Service';
-            formMessage.className = 'form-message error';
-            isValid = false;
-        }
-        
-        if (!isValid) return;
-        
-        // Отправка данных
-        const formData = new FormData(form);
+        // Собираем данные вручную
+        const formData = new URLSearchParams();
+        formData.append('username', usernameInput.value.trim());
+        formData.append('email', emailInput.value.trim());
+        formData.append('password', passwordInput.value);
+        formData.append('role', document.getElementById('role').value);
+        formData.append('secret_code', document.getElementById('secret_code').value.trim());
+        formData.append('terms', termsCheckbox.checked ? 'on' : 'off');
         
         try {
-            const response = await fetch('../php/register.php', {
+            const response = await fetch('http://localhost/crime-andreas/php/register.php', {
                 method: 'POST',
+                headers: {
+                    'Content-Type': 'application/x-www-form-urlencoded',
+                },
                 body: formData
             });
             
@@ -154,7 +116,6 @@ document.addEventListener('DOMContentLoaded', function() {
                 formMessage.className = 'form-message success';
                 form.reset();
                 
-                // Перенаправление через 2 секунды
                 setTimeout(() => {
                     window.location.href = 'login.html';
                 }, 2000);
@@ -163,7 +124,8 @@ document.addEventListener('DOMContentLoaded', function() {
                 formMessage.className = 'form-message error';
             }
         } catch (error) {
-            formMessage.textContent = 'Connection error. Please try again.';
+            console.error('Error:', error);
+            formMessage.textContent = 'Connection error: ' + error.message;
             formMessage.className = 'form-message error';
         }
     });

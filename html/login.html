@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <title>Login — Crime Andreas</title>
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="brand">
+                <a href="../index.html"><img src="../images/index-images/photo_2025-05-16_06-38-52-Photoroom.png" alt="Crime Andreas Logo" class="logo"></a>
+                <h1>CRIME ANDREAS</h1>
+            </div>
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="organizations.html">Organizations</a>
+                <a href="territories.html">Territories</a>
+                <a href="Gang.html">Gangs</a>
+                <a href="timline.html">Timeline</a>
+                <a href="register.html">Register</a>
+                <a href="login.html" class="active">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="login-hero">
+            <div class="hero-overlay"></div>
+            <h1 class="hero-title">LOGIN</h1>
+            <p class="hero-subtitle">Access Restricted Area</p>
+        </section>
+
+        <section class="login-form-section">
+            <div class="form-container">
+                <div class="form-header">
+                    <div class="form-icon">🔐</div>
+                    <h2>AUTHORIZED ACCESS ONLY</h2>
+                    <p>Enter your credentials to continue</p>
+                </div>
+
+                <form id="loginForm" action="../php/login.php" method="POST">
+                    <!-- Username -->
+                    <div class="form-group">
+                        <label for="username">Username or Email *</label>
+                        <input type="text" id="username" name="username" required>
+                        <span class="error-message" id="usernameError"></span>
+                    </div>
+
+                    <!-- Password -->
+                    <div class="form-group">
+                        <label for="password">Password *</label>
+                        <input type="password" id="password" name="password" required>
+                        <span class="error-message" id="passwordError"></span>
+                    </div>
+
+                    <!-- Remember me -->
+                    <div class="form-group checkbox">
+                        <label>
+                            <input type="checkbox" id="remember" name="remember">
+                            Remember me
+                        </label>
+                    </div>
+
+                    <button type="submit" class="login-btn">LOGIN</button>
+                    
+                    <div class="form-footer">
+                        <p>Don't have an account? <a href="register.html">Register here</a></p>
+                        <p><a href="forgot-password.html" class="forgot-link">Forgot password?</a></p>
+                    </div>
+                </form>
+
+                <div id="formMessage" class="form-message"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright © 2006 Crime Andreas. All rights reserved.</p>
+    </footer>
+
+    <script src="../js/login.js"></script>
+</body>
+</html>
